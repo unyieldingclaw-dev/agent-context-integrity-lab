@@ -1,5 +1,9 @@
 # Agent Context Integrity Lab (ACIL)
 
+<p align="left">
+  <img src="assets/branding/icon-128.png" alt="Agent Context Integrity Lab logo" width="128" height="128" />
+</p>
+
 A small, public research lab for **reproducible, falsifiable experiments** about context integrity in AI engineering workflows.
 
 **Status:** First EXP-001 four-cell pilot completed locally; [provisional qualitative observations](results/exp-001-pilot-2026-11-19.md) are under review. **No formal evaluation or model comparison has been established.**
